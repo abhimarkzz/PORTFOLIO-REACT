@@ -18,4 +18,4 @@ npm test           # run unit + integration tests (Jest-compatible via Vitest)
 - Architecture: Container/Presenter pattern (ProjectsContainer + ProjectsUI/ProjectCard),
   global state via AppContext, custom hooks (useTheme, useLocalStorage), useReducer for
   filter state, controlled (ContactForm) + uncontrolled (NewsletterForm) inputs,
-  ErrorBoundary + fallback, and protected /admin route via fake auth.
+  ErrorBoundary + fallback and protected /admin route via fake auth.
