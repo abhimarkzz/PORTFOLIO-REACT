@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-page-gradient text-slate-100 font-sans transition-colors duration-300;
+}
+
+/* Light mode override - applied when <html> does NOT have class="dark" */
+html:not(.dark) body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+/* Reusable glassmorphism utility */
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-xl;
+}
+
+html:not(.dark) .glass {
+  @apply bg-white/70 border-slate-200 shadow-md;
+}
+
+.gradient-text {
+  @apply bg-brand-gradient bg-clip-text text-transparent;
+}
+
+.section-heading {
+  @apply text-3xl md:text-4xl font-bold text-center mb-10 tracking-tight;
+}
